@@ -107,6 +107,7 @@ return {
 			"stylua",
 			-- Python
 			"ruff",
+			"debugpy",
 			-- C/C++
 			"clang-format",
 			-- Rust
