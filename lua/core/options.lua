@@ -77,5 +77,15 @@ vim.diagnostic.config({
 	underline = { severity = vim.diagnostic.severity.ERROR },
 	virtual_text = true,
 	virtual_lines = true,
-	jump = { float = true },
+	jump = {
+		on_jump = function(_, bufnr)
+			vim.diagnostic.open_float({
+				bufnr = bufnr,
+				scope = "cursor",
+				focus = false,
+				border = "rounded",
+				source = "if_many",
+			})
+		end,
+	},
 })
