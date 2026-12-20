@@ -18,6 +18,12 @@ return {
 			"json",
 			"yaml",
 			"toml",
+			"javascript",
+			"typescript",
+			"tsx",
+			"html",
+			"css",
+			"scss",
 		})
 
 		-- Enable treesitter highlighting
@@ -34,6 +40,13 @@ return {
 				"json",
 				"yaml",
 				"toml",
+				"javascript",
+				"javascriptreact",
+				"typescript",
+				"typescriptreact",
+				"html",
+				"css",
+				"scss",
 			},
 			callback = function()
 				vim.treesitter.start()

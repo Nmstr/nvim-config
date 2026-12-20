@@ -91,6 +91,20 @@ return {
 					},
 				},
 			}, -- Rust
+			vtsls = {
+				settings = {
+					typescript = {
+						inlayHints = {
+							parameterNames = { enabled = "all" },
+							parameterTypes = { enabled = true },
+							variableTypes = { enabled = true },
+							propertyDeclarationTypes = { enabled = true },
+							functionLikeReturnTypes = { enabled = true },
+							enumMemberValues = { enabled = true },
+						},
+					},
+				},
+			}, -- JavaScript / TypeScript
 		}
 		-- Ensure above servers and tools are installed
 		local ensure_installed = vim.tbl_keys(servers or {})
@@ -112,6 +126,9 @@ return {
 			"clang-format",
 			-- Rust
 			"codelldb",
+			-- JavaScript / TypeScript
+			"prettier",
+			"eslint-lsp",
 		})
 
 		require("mason-tool-installer").setup({ ensure_installed = ensure_installed })

@@ -33,6 +33,13 @@ return {
 			cpp = { "clang_format" },
 			qml = { "qmlformat" },
 			rust = { "rustfmt" },
+			javascript = { "prettier" },
+			javascriptreact = { "prettier" },
+			typescript = { "prettier" },
+			typescriptreact = { "prettier" },
+			html = { "prettier" },
+			css = { "prettier" },
+			scss = { "prettier" },
 		},
 	},
 }
