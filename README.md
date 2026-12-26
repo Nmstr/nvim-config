@@ -1,5 +1,2 @@
-```
-This is my personal nvim configuration.
-
-Available as is.
-```
+Additional setup is required for:
+- [godot](./instructions/godot.md)
