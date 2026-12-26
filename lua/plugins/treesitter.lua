@@ -24,6 +24,7 @@ return {
 			"html",
 			"css",
 			"scss",
+			"gdscript",
 		})
 
 		-- Enable treesitter highlighting
@@ -47,6 +48,7 @@ return {
 				"html",
 				"css",
 				"scss",
+				"gdscript",
 			},
 			callback = function()
 				vim.treesitter.start()

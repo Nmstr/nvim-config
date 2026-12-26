@@ -105,10 +105,17 @@ return {
 					},
 				},
 			}, -- JavaScript / TypeScript
+			gdscript = {}, -- Godot GDScript
 		}
 		-- Ensure above servers and tools are installed
 		local ensure_installed = vim.tbl_keys(servers or {})
 
+		-- Exclude what should not be installed
+		ensure_installed = vim.tbl_filter(function(server)
+			return server ~= "gdscript"
+		end, vim.tbl_keys(servers))
+
+		-- Remap names that are different
 		local mason_name_map = {
 			rust_analyzer = "rust-analyzer",
 		}
