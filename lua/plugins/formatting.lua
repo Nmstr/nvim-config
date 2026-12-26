@@ -40,6 +40,7 @@ return {
 			html = { "prettier" },
 			css = { "prettier" },
 			scss = { "prettier" },
+			gdscript = { "gdscript-formatter" },
 		},
 	},
 }

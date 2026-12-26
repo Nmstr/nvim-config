@@ -136,6 +136,8 @@ return {
 			-- JavaScript / TypeScript
 			"prettier",
 			"eslint-lsp",
+			-- Godot
+			"gdscript-formatter",
 		})
 
 		require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
