@@ -21,3 +21,9 @@
 1. Open `~/.zshrc`
 2. Add `alias gnvim="nvim --listen .godot/nvim.sock"`
 
+# Enable Debug Adapter
+
+1. Open Godot
+2. Go to `Editor > Editor Settings > Network > Debug Adapter`
+3. Set `Remote Port` to `6006`
+
